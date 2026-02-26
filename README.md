@@ -1,4 +1,4 @@
-# USA-Demographics-Decline-Effects-on-Economic-Growth
+# Time-Series: USA-Demographics-Decline-Effects-on-Economic-Growth
 The slack on economic growth due to population decline is a major modern problem, we
 conduct our study to explore how visionary political policies on demographics would have
 effects on the future trends of national economic growth. A predictive statistical model will
